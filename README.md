@@ -10,7 +10,7 @@ I enjoy working with **Python, SQL, Machine Learning, Generative AI, RAG, LLMs, 
 
 ## 🧠 About Me
 
-- 🎓 Computer Science Engineering graduate
+- 🎓 Information Science Engineering graduate
 - 🤖 Interested in **AI/ML, Generative AI & Data Analytics**
 - 🔍 Exploring **LLMs, RAG, AI Agents & NLP**
 - 📊 Interested in turning data into meaningful insights
