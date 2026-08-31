@@ -2,7 +2,7 @@
 
 ### 🤖 AI & Data Analyst | Generative AI | Machine Learning
 
-I’m a Computer Science graduate passionate about building **AI-powered applications, intelligent data solutions, and practical machine learning systems**.
+I’m a Information Science and Engineering graduate passionate about building **AI-powered applications, intelligent data solutions, and practical machine learning systems**.
 
 I enjoy working with **Python, SQL, Machine Learning, Generative AI, RAG, LLMs, and Data Visualization** to turn ideas into real-world projects.
 
