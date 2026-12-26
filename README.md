@@ -1,88 +1,85 @@
-# 👋 Hi, I'm Rifa Zam Zam
 
-### 🤖 AI & Data Analyst | Generative AI | Machine Learning
+<h2>👋 Hi, I'm Rifa Zam Zam</h2>
 
-I’m a Information Science and Engineering graduate passionate about building **AI-powered applications, intelligent data solutions, and practical machine learning systems**.
+<h3>🌐 Associate Engineer – Network Admin | Network Security | Cloud Computing</h3>
 
-I enjoy working with **Python, SQL, Machine Learning, Generative AI, RAG, LLMs, and Data Visualization** to turn ideas into real-world projects.
+<p>
+I'm an Information Science and Engineering graduate currently working in Network Administration and Network Security.
+</p>
 
----
-
-## 🧠 About Me
-
-- 🎓 Information Science Engineering graduate
-- 🤖 Interested in **AI/ML, Generative AI & Data Analytics**
-- 🔍 Exploring **LLMs, RAG, AI Agents & NLP**
-- 📊 Interested in turning data into meaningful insights
-- ☁️ Learning and working with **AWS & Cloud technologies**
-- 🚀 Always building and learning something new
+<p>
+I work with network monitoring, firewall operations, VPN troubleshooting, and infrastructure support. I'm passionate about exploring cloud networking, AWS, and secure infrastructure technologies.
+</p>
 
 ---
 
-## 🛠️ Tech Stack
+<h2>🧠 About Me</h2>
 
-### 👩‍💻 Programming
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+- 🎓 Information Science and Engineering graduate
+- 💼 Associate Engineer – Network Admin
+- 🌐 Working with Network Administration & Security Operations
+- 🔥 Experience with Firewall Monitoring and VPN Troubleshooting
+- ☁️ Learning AWS Cloud Networking and Cloud Security
+- 🐧 Exploring Linux Administration and DevOps
+- 🚀 Passionate about building practical infrastructure projects
 
-### 🤖 AI & Machine Learning
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-102230?style=for-the-badge)
-![Deep Learning](https://img.shields.io/badge/Deep%20Learning-FF6F00?style=for-the-badge)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Generative AI](https://img.shields.io/badge/Generative%20AI-8A2BE2?style=for-the-badge)
-![LLMs](https://img.shields.io/badge/LLMs-412991?style=for-the-badge)
+---
 
-### 🧠 GenAI & Development
-![RAG](https://img.shields.io/badge/RAG-6A5ACD?style=for-the-badge)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+<h2>🛠️ Tech Stack</h2>
 
-### 📊 Data & Visualization
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+<h3>🌐 Networking</h3>
 
-### ☁️ Cloud & Tools
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Networking](https://img.shields.io/badge/Networking-0078D4?style=for-the-badge)
+![TCP/IP](https://img.shields.io/badge/TCP%2FIP-00599C?style=for-the-badge)
+![DNS](https://img.shields.io/badge/DNS-4479A1?style=for-the-badge)
+![DHCP](https://img.shields.io/badge/DHCP-2563EB?style=for-the-badge)
+![VPN](https://img.shields.io/badge/VPN-008577?style=for-the-badge)
+![VLAN](https://img.shields.io/badge/VLAN-6A5ACD?style=for-the-badge)
+
+<h3>🔐 Network Security</h3>
+
+![Fortinet](https://img.shields.io/badge/Fortinet-EE3124?style=for-the-badge&logo=fortinet&logoColor=white)
+![Firewall](https://img.shields.io/badge/Firewall-333333?style=for-the-badge)
+![FortiManager](https://img.shields.io/badge/FortiManager-EE3124?style=for-the-badge)
+![Zabbix](https://img.shields.io/badge/Zabbix-DC382D?style=for-the-badge&logo=zabbix&logoColor=white)
+
+<h3>☁️ Cloud Computing</h3>
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![EC2](https://img.shields.io/badge/EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white)
+![VPC](https://img.shields.io/badge/VPC-FF9900?style=for-the-badge)
+![IAM](https://img.shields.io/badge/IAM-232F3E?style=for-the-badge)
+
+<h3>🐧 Operating Systems & DevOps</h3>
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 
 ---
 
-## 🚀 Featured Projects
+<h2>🚀 Projects</h2>
 
-### 🤖 Smart Document Analyzer
-**RAG • LLM • Vector Database • FastAPI • React**
-
-An AI-powered document analysis system that uses Retrieval-Augmented Generation to allow users to interact with their documents and retrieve relevant information intelligently.
-
-### 🩺 Skin Lesion Detection
-**Python • TensorFlow • CNN • Streamlit**
-
-A deep learning application for detecting and classifying skin lesions using Convolutional Neural Networks.
-
-### 🌱 Agricultural AI Assistant
-**Python • AI • Streamlit**
-
-An AI-powered assistant designed to provide useful agricultural information through an interactive application.
-
-### 📊 E-Commerce Analytics Dashboard
-**Power BI • DAX • Data Analytics**
-
-An interactive business intelligence dashboard designed to analyze e-commerce performance and generate meaningful insights.
+- ☁️ Cloud & Network Security Lab – In Progress
+- 🤖 Smart Document Analyzer – RAG-based application
+- 📊 Power BI SuperStore Dashboard
 
 ---
 
-## 📈 What I'm Currently Exploring
+<h2>📚 Currently Learning</h2>
 
-```text
-Generative AI
-      ↓
-LLMs → RAG → Vector Databases → AI Agents
-      ↓
-Intelligent Applications
+- AWS Networking (VPC, Subnets, Route Tables)
+- AWS Security (IAM, Security Groups)
+- Cloud Security Fundamentals
+- Linux Administration
+- DevOps Fundamentals
+- Network Monitoring & Automation
+
+---
+
+<h2>🤝 Connect With Me</h2>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rifa-zam-zam31/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rifaaa31)
